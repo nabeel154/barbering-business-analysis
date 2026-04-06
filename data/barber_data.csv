@@ -1,0 +1,181 @@
+appointment_id,date,day_of_week,service_type,price,customer_type,appointment_time,duration_mins,tip,total_revenue
+APT004,2025-09-02,Tuesday,Student Cut,15,Returning,Evening,30,3,18
+APT012,2025-09-02,Tuesday,Beard Trim,12,Returning,Afternoon,24,10,22
+APT023,2025-09-03,Wednesday,Haircut,25,Returning,Morning,38,3,28
+APT043,2025-09-04,Thursday,Student Cut,19,Returning,Afternoon,23,3,22
+APT089,2025-09-04,Thursday,Haircut + Beard,31,Returning,Evening,50,3,34
+APT079,2025-09-06,Saturday,Haircut + Beard,29,Returning,Afternoon,56,3,32
+APT008,2025-09-06,Saturday,Haircut + Beard,32,Returning,Afternoon,46,5,37
+APT169,2025-09-06,Saturday,Student Cut,17,Returning,Evening,33,1,18
+APT152,2025-09-06,Saturday,Skin Fade,25,Returning,Evening,42,0,25
+APT080,2025-09-07,Sunday,Line Up,13,Returning,Morning,20,0,13
+APT002,2025-09-09,Tuesday,Skin Fade,26,Returning,Afternoon,42,2,28
+APT145,2025-09-09,Tuesday,Haircut,20,Returning,Morning,34,1,21
+APT153,2025-09-10,Wednesday,Beard Trim,14,Returning,Morning,15,7,21
+APT054,2025-09-11,Thursday,Haircut + Beard,38,Returning,Evening,50,1,39
+APT147,2025-09-12,Friday,Skin Fade,24,Returning,Afternoon,47,0,24
+APT142,2025-09-13,Saturday,Haircut,23,New,Morning,29,2,25
+APT030,2025-09-13,Saturday,Haircut,24,Returning,Afternoon,35,2,26
+APT133,2025-09-14,Sunday,Haircut,21,Returning,Morning,27,5,26
+APT005,2025-09-20,Saturday,Student Cut,22,Returning,Afternoon,26,2,24
+APT144,2025-09-20,Saturday,Skin Fade,26,Returning,Afternoon,43,7,33
+APT137,2025-09-23,Tuesday,Line Up,10,New,Morning,16,3,13
+APT085,2025-09-23,Tuesday,Student Cut,17,Returning,Evening,28,0,17
+APT108,2025-09-24,Wednesday,Student Cut,22,Returning,Afternoon,34,0,22
+APT103,2025-09-27,Saturday,Haircut,24,Returning,Evening,27,2,26
+APT105,2025-09-28,Sunday,Haircut + Beard,35,Returning,Afternoon,50,2,37
+APT131,2025-09-30,Tuesday,Student Cut,17,Returning,Evening,21,2,19
+APT097,2025-10-01,Wednesday,Student Cut,18,Returning,Afternoon,28,1,19
+APT125,2025-10-02,Thursday,Skin Fade,26,New,Evening,44,2,28
+APT112,2025-10-03,Friday,Student Cut,18,New,Afternoon,34,5,23
+APT111,2025-10-03,Friday,Beard Trim,12,Returning,Evening,25,0,12
+APT168,2025-10-04,Saturday,Student Cut,20,Returning,Evening,21,2,22
+APT091,2025-10-04,Saturday,Skin Fade,22,Returning,Afternoon,46,5,27
+APT167,2025-10-10,Friday,Haircut,24,Returning,Afternoon,36,5,29
+APT046,2025-10-10,Friday,Skin Fade,28,New,Afternoon,35,3,31
+APT027,2025-10-12,Sunday,Beard Trim,10,Returning,Evening,19,3,13
+APT009,2025-10-12,Sunday,Haircut,19,Returning,Morning,34,2,21
+APT099,2025-10-13,Monday,Student Cut,22,Returning,Afternoon,27,0,22
+APT057,2025-10-14,Tuesday,Student Cut,18,Returning,Afternoon,34,1,19
+APT156,2025-10-14,Tuesday,Student Cut,18,New,Evening,26,5,23
+APT016,2025-10-15,Wednesday,Haircut + Beard,33,Returning,Afternoon,44,2,35
+APT090,2025-10-17,Friday,Haircut,27,Returning,Evening,35,1,28
+APT159,2025-10-18,Saturday,Haircut + Beard,36,Returning,Evening,58,2,38
+APT084,2025-10-20,Monday,Skin Fade,28,New,Afternoon,40,1,29
+APT126,2025-10-21,Tuesday,Haircut + Beard,34,Returning,Evening,60,1,35
+APT165,2025-10-21,Tuesday,Student Cut,19,New,Afternoon,34,2,21
+APT081,2025-10-21,Tuesday,Student Cut,21,Returning,Morning,34,3,24
+APT015,2025-10-22,Wednesday,Student Cut,18,New,Morning,29,5,23
+APT092,2025-10-23,Thursday,Haircut + Beard,38,New,Afternoon,42,0,38
+APT161,2025-10-25,Saturday,Haircut + Beard,28,New,Afternoon,57,5,33
+APT075,2025-10-25,Saturday,Beard Trim,19,Returning,Evening,15,1,20
+APT171,2025-10-28,Tuesday,Beard Trim,11,New,Morning,20,1,12
+APT041,2025-10-28,Tuesday,Student Cut,16,New,Morning,35,3,19
+APT011,2025-10-29,Wednesday,Haircut,21,New,Afternoon,37,5,26
+APT013,2025-10-30,Thursday,Beard Trim,10,Returning,Afternoon,24,1,11
+APT163,2025-10-30,Thursday,Beard Trim,11,Returning,Evening,16,2,13
+APT175,2025-10-30,Thursday,Student Cut,21,New,Evening,21,0,21
+APT174,2025-10-31,Friday,Beard Trim,10,New,Afternoon,18,1,11
+APT034,2025-10-31,Friday,Haircut,19,Returning,Evening,30,0,19
+APT109,2025-11-01,Saturday,Student Cut,21,New,Afternoon,23,2,23
+APT093,2025-11-01,Saturday,Haircut,22,New,Evening,32,3,25
+APT160,2025-11-01,Saturday,Haircut + Beard,31,Returning,Morning,59,0,31
+APT102,2025-11-01,Saturday,Student Cut,25,New,Evening,23,1,26
+APT104,2025-11-02,Sunday,Haircut,25,Returning,Afternoon,31,5,30
+APT132,2025-11-02,Sunday,Skin Fade,29,Returning,Evening,44,0,29
+APT042,2025-11-02,Sunday,Beard Trim,15,Returning,Morning,19,1,16
+APT052,2025-11-05,Wednesday,Student Cut,16,Returning,Afternoon,34,1,17
+APT122,2025-11-06,Thursday,Student Cut,18,New,Evening,27,0,18
+APT070,2025-11-08,Saturday,Skin Fade,25,New,Afternoon,48,5,30
+APT148,2025-11-10,Monday,Haircut,22,Returning,Evening,29,0,22
+APT047,2025-11-10,Monday,Haircut + Beard,34,Returning,Afternoon,43,1,35
+APT019,2025-11-10,Monday,Student Cut,15,New,Afternoon,21,5,20
+APT033,2025-11-12,Wednesday,Haircut,19,Returning,Morning,26,5,24
+APT077,2025-11-13,Thursday,Haircut + Beard,36,New,Evening,42,5,41
+APT067,2025-11-14,Friday,Line Up,13,Returning,Evening,14,1,14
+APT038,2025-11-14,Friday,Haircut,23,New,Afternoon,30,3,26
+APT128,2025-11-15,Saturday,Skin Fade,27,Returning,Morning,45,1,28
+APT170,2025-11-19,Wednesday,Haircut,23,Returning,Morning,29,5,28
+APT037,2025-11-20,Thursday,Haircut,24,New,Evening,39,3,27
+APT164,2025-11-22,Saturday,Haircut,23,Returning,Evening,40,5,28
+APT063,2025-11-22,Saturday,Haircut + Beard,37,New,Morning,47,1,38
+APT151,2025-11-22,Saturday,Skin Fade,24,New,Afternoon,43,5,29
+APT141,2025-11-24,Monday,Student Cut,16,New,Morning,35,5,21
+APT114,2025-11-25,Tuesday,Haircut + Beard,30,Returning,Evening,57,5,35
+APT026,2025-11-28,Friday,Student Cut,15,Returning,Afternoon,31,5,20
+APT088,2025-11-28,Friday,Student Cut,22,New,Evening,26,3,25
+APT014,2025-11-29,Saturday,Skin Fade,22,Returning,Morning,36,0,22
+APT051,2025-11-29,Saturday,Skin Fade,25,Returning,Morning,46,3,28
+APT113,2025-12-01,Monday,Haircut + Beard,38,New,Evening,58,1,39
+APT083,2025-12-03,Wednesday,Beard Trim,12,New,Afternoon,17,1,13
+APT154,2025-12-04,Thursday,Student Cut,22,Returning,Evening,30,3,25
+APT155,2025-12-04,Thursday,Student Cut,22,New,Morning,28,1,23
+APT078,2025-12-04,Thursday,Student Cut,19,Returning,Afternoon,24,3,22
+APT149,2025-12-04,Thursday,Haircut + Beard,30,Returning,Afternoon,57,5,35
+APT115,2025-12-05,Friday,Beard Trim,12,Returning,Afternoon,18,7,19
+APT060,2025-12-05,Friday,Skin Fade,26,Returning,Evening,50,5,31
+APT035,2025-12-06,Saturday,Skin Fade,26,Returning,Afternoon,41,0,26
+APT086,2025-12-06,Saturday,Haircut + Beard,30,Returning,Afternoon,49,3,33
+APT017,2025-12-06,Saturday,Haircut,23,Returning,Afternoon,40,5,28
+APT036,2025-12-06,Saturday,Haircut + Beard,29,Returning,Evening,49,5,34
+APT140,2025-12-07,Sunday,Line Up,15,Returning,Afternoon,19,2,17
+APT003,2025-12-08,Monday,Haircut,24,Returning,Morning,33,0,24
+APT061,2025-12-10,Wednesday,Student Cut,20,Returning,Afternoon,34,2,22
+APT178,2025-12-10,Wednesday,Haircut + Beard,36,Returning,Afternoon,49,5,41
+APT007,2025-12-11,Thursday,Line Up,14,Returning,Afternoon,19,1,15
+APT139,2025-12-11,Thursday,Beard Trim,16,Returning,Afternoon,21,2,18
+APT050,2025-12-11,Thursday,Haircut,20,Returning,Evening,33,3,23
+APT123,2025-12-12,Friday,Student Cut,16,Returning,Morning,22,3,19
+APT068,2025-12-12,Friday,Haircut,22,New,Morning,40,0,22
+APT040,2025-12-12,Friday,Haircut,21,New,Afternoon,29,0,21
+APT049,2025-12-13,Saturday,Line Up,15,New,Afternoon,17,5,20
+APT066,2025-12-15,Monday,Student Cut,17,New,Evening,32,0,17
+APT143,2025-12-15,Monday,Skin Fade,28,Returning,Morning,38,1,29
+APT064,2025-12-16,Tuesday,Haircut,23,Returning,Evening,39,1,24
+APT062,2025-12-16,Tuesday,Student Cut,22,New,Afternoon,35,3,25
+APT146,2025-12-17,Wednesday,Student Cut,20,Returning,Afternoon,32,3,23
+APT118,2025-12-18,Thursday,Skin Fade,29,Returning,Evening,36,5,34
+APT179,2025-12-18,Thursday,Haircut + Beard,30,Returning,Afternoon,53,2,32
+APT053,2025-12-19,Friday,Haircut + Beard,38,New,Evening,46,0,38
+APT119,2025-12-19,Friday,Student Cut,20,Returning,Evening,24,2,22
+APT177,2025-12-20,Saturday,Skin Fade,27,Returning,Evening,48,2,29
+APT032,2025-12-20,Saturday,Haircut,21,New,Afternoon,25,0,21
+APT073,2025-12-23,Tuesday,Haircut + Beard,29,New,Morning,45,2,31
+APT082,2025-12-23,Tuesday,Skin Fade,29,Returning,Evening,37,5,34
+APT074,2025-12-26,Friday,Haircut + Beard,39,New,Evening,45,2,41
+APT120,2025-12-26,Friday,Line Up,10,Returning,Morning,13,3,13
+APT166,2025-12-26,Friday,Skin Fade,22,New,Evening,44,5,27
+APT087,2025-12-27,Saturday,Haircut + Beard,34,Returning,Evening,40,2,36
+APT024,2025-12-28,Sunday,Haircut,22,Returning,Afternoon,40,2,24
+APT039,2025-12-30,Tuesday,Skin Fade,26,Returning,Evening,40,0,26
+APT136,2026-01-01,Thursday,Haircut,19,Returning,Evening,29,1,20
+APT176,2026-01-01,Thursday,Student Cut,15,New,Evening,25,2,17
+APT018,2026-01-02,Friday,Haircut,25,Returning,Afternoon,31,5,30
+APT094,2026-01-03,Saturday,Line Up,14,Returning,Afternoon,12,7,21
+APT069,2026-01-04,Sunday,Beard Trim,16,Returning,Evening,19,3,19
+APT172,2026-01-05,Monday,Student Cut,20,Returning,Morning,22,2,22
+APT106,2026-01-05,Monday,Student Cut,18,Returning,Morning,34,2,20
+APT124,2026-01-06,Tuesday,Skin Fade,25,New,Afternoon,44,2,27
+APT058,2026-01-07,Wednesday,Skin Fade,23,Returning,Afternoon,46,3,26
+APT006,2026-01-10,Saturday,Haircut + Beard,32,Returning,Afternoon,54,3,35
+APT107,2026-01-13,Tuesday,Student Cut,20,Returning,Afternoon,24,3,23
+APT096,2026-01-14,Wednesday,Haircut + Beard,36,Returning,Morning,44,2,38
+APT138,2026-01-15,Thursday,Haircut,24,Returning,Afternoon,25,1,25
+APT071,2026-01-16,Friday,Haircut,19,New,Morning,26,2,21
+APT135,2026-01-17,Saturday,Line Up,9,Returning,Evening,18,3,12
+APT059,2026-01-17,Saturday,Student Cut,18,Returning,Evening,33,3,21
+APT055,2026-01-17,Saturday,Haircut + Beard,35,New,Morning,49,1,36
+APT129,2026-01-18,Sunday,Haircut,21,Returning,Afternoon,25,2,23
+APT001,2026-01-20,Tuesday,Student Cut,22,Returning,Afternoon,34,2,24
+APT180,2026-01-23,Friday,Haircut + Beard,29,Returning,Afternoon,58,10,39
+APT045,2026-01-27,Tuesday,Student Cut,22,Returning,Evening,29,2,24
+APT065,2026-01-28,Wednesday,Haircut + Beard,33,New,Evening,57,2,35
+APT098,2026-01-28,Wednesday,Skin Fade,27,Returning,Afternoon,35,2,29
+APT095,2026-01-30,Friday,Student Cut,15,New,Evening,21,0,15
+APT072,2026-01-30,Friday,Skin Fade,33,Returning,Evening,35,0,33
+APT158,2026-01-31,Saturday,Beard Trim,10,New,Afternoon,23,2,12
+APT117,2026-01-31,Saturday,Student Cut,17,Returning,Afternoon,27,3,20
+APT025,2026-02-03,Tuesday,Haircut + Beard,30,Returning,Morning,53,5,35
+APT029,2026-02-03,Tuesday,Skin Fade,27,New,Afternoon,44,5,32
+APT031,2026-02-03,Tuesday,Haircut,19,Returning,Afternoon,31,2,21
+APT010,2026-02-06,Friday,Student Cut,20,New,Evening,35,3,23
+APT020,2026-02-07,Saturday,Skin Fade,30,Returning,Evening,38,1,31
+APT022,2026-02-09,Monday,Line Up,15,Returning,Morning,13,2,17
+APT056,2026-02-10,Tuesday,Haircut,25,Returning,Afternoon,40,5,30
+APT021,2026-02-11,Wednesday,Student Cut,17,Returning,Afternoon,22,3,20
+APT150,2026-02-11,Wednesday,Beard Trim,18,Returning,Evening,23,5,23
+APT127,2026-02-12,Thursday,Student Cut,15,Returning,Afternoon,24,3,18
+APT121,2026-02-13,Friday,Haircut + Beard,33,Returning,Evening,51,1,34
+APT110,2026-02-14,Saturday,Skin Fade,22,Returning,Evening,50,3,25
+APT048,2026-02-18,Wednesday,Haircut,21,Returning,Evening,34,5,26
+APT100,2026-02-19,Thursday,Haircut + Beard,28,Returning,Morning,59,2,30
+APT044,2026-02-19,Thursday,Student Cut,18,Returning,Evening,21,0,18
+APT116,2026-02-20,Friday,Skin Fade,22,New,Afternoon,41,5,27
+APT028,2026-02-20,Friday,Skin Fade,22,Returning,Afternoon,38,3,25
+APT130,2026-02-20,Friday,Skin Fade,29,Returning,Morning,35,3,32
+APT134,2026-02-21,Saturday,Line Up,11,Returning,Afternoon,17,2,13
+APT157,2026-02-21,Saturday,Beard Trim,14,Returning,Morning,21,7,21
+APT162,2026-02-25,Wednesday,Student Cut,19,Returning,Morning,31,0,19
+APT076,2026-02-26,Thursday,Beard Trim,12,Returning,Afternoon,23,2,14
+APT173,2026-02-27,Friday,Haircut,21,Returning,Afternoon,25,0,21
+APT101,2026-02-28,Saturday,Line Up,11,Returning,Evening,13,3,14

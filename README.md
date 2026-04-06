@@ -103,6 +103,14 @@ By analysing revenue, customer behaviour, and service efficiency, it becomes pos
 
 ---
 
+## Future Improvements
+- Incorporating real-world data instead of simulated data
+- Adding more detailed time analysis, such as hourly trends
+- Building an interactive dashboard using Power BI or Tableau
+- Extending the analysis to include customer retention modelling
+
+---
+
 ## Project Structure
 
 ```text
@@ -119,8 +127,6 @@ barbering-business-analysis/
 │   ├── efficiency_by_service.png
 │   └── tip_by_service.png
 
-Future Improvements
-- Incorporating real-world data instead of simulated data
-- Adding more detailed time analysis, such as hourly trends
-- Building an interactive dashboard using Power BI or Tableau
-- Extending the analysis to include customer retention modelling
+
+
+
